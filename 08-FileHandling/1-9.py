@@ -9,6 +9,8 @@ file_name = 'it_company.txt'
 job_title = 'Software Engineer'
 
 with open('it_company.csv', "r") as file:
-   for line in:
+   count=1
+   for line in file:
       if job_title in line:
-         print 
+         print(f'{count}.{line}', end="") 
+         count+=1

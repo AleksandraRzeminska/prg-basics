@@ -21,3 +21,5 @@ seven_wonders_sorted = sorted(seven_wonders)
 with open(file_name, 'w') as file:
       for item in seven_wonders_sorted:
          file.write(f"{item}\n")
+
+print("Otwórz plik seven_wonders.txt")
