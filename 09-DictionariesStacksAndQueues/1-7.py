@@ -14,7 +14,10 @@ products = {
 for numer, (product, amount) in enumerate(products.items(), start=1):
     print(f"{numer}. {product}, {amount}")
 
+print(list(products))
+
 suma=0
-for amount in products.values():
+
+for amount in products.values():   
     suma+=amount
 print(f"The total number of products {suma}")
