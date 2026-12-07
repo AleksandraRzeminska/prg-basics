@@ -49,4 +49,4 @@ print(person["phone"])
 
 print("\n--- Updated dictionary ---")
 for key, value in person.items():
-    print(f"{key}: {value}")
+   print(f"{key}: {value}")
