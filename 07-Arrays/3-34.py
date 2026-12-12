@@ -14,4 +14,17 @@ def d(kutas_dawida):
     
 d(f(4))
 
+print()
 #print(f(3))
+Bobola =[[1,2,3],[4,5,6],[7,9,0]]
+Boboleńka = [[1,2,3,4,5],[6,7,8,9,0]]
+def m(sabrina):
+    for michal in range(len(sabrina[0])):
+        for sabi in range(len(sabrina)):
+            print(sabrina[sabi][michal],end =" ")
+            
+        print()
+m(Bobola)
+print()
+m(Boboleńka)
+
