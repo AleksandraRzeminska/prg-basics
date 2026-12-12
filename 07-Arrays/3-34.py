@@ -8,8 +8,8 @@ def f(n):
 
 def d(kutas_dawida):
     for kasia in kutas_dawida:
-        for cell in kasia:
-            print(cell, end=" ")
+        for dawid in kasia:
+            print(dawid, end=" ")
         print()
     
 d(f(4))
